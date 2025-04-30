@@ -1,0 +1,33 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "go: run package",
+			"command": "go",
+			"args": [
+				"run",
+				"-ldflags=-s -w",
+				"${fileDirname}"
+			],
+			"detail": "Run the current package",
+			"group": "build",
+			"problemMatcher": [
+				"$go"
+			],
+			"presentation": {
+				"reveal": "always",
+				"focus": true,
+				"echo": true,
+				"showReuseMessage": false,
+				"clear": false
+			},
+			"runOptions": {
+				"runOn": "folderOpen"
+			},
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+		},
+	]
+}
